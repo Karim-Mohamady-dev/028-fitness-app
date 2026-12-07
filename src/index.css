@@ -1,54 +1,65 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
 
 @theme {
-  --font-sans: "Manrope", "Segoe UI", system-ui, sans-serif;
-  --color-accent: #c2410c;
+  --font-sans: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-display: 'Archivo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --color-bone: #f5f2ea;
+  --color-bone2: #ffffff;
+  --color-coal: #14161a;
+  --color-coal2: #1e2126;
+  --color-signal: #ff4d1c;
+  --color-signal2: #d93a0d;
+  --color-mute: #66665f;
+  --color-line: #ded9cd;
+  --color-line-dark: #2c3037;
 }
 
-:root { --accent: #c2410c; }
-html { scroll-behavior: smooth; }
-body { font-family: var(--font-sans); background: #ffffff; color: #181818; }
-h1, h2, h3, h4 { text-wrap: balance; }
-p { text-wrap: pretty; }
-.heading-1 { font-size: 3.75rem; line-height: 1; font-weight: 600; }
-.heading-2 { font-size: 3rem; line-height: 1; font-weight: 600; }
-.heading-3 { font-size: 2.25rem; line-height: 2.5rem; font-weight: 600; }
-.heading-4 { font-size: 1.875rem; line-height: 2.25rem; font-weight: 600; }
-.heading-5 { font-size: 1.5rem; line-height: 2rem; font-weight: 600; }
-.heading-6 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 600; }
-.title-1 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 500; }
-.title-2 { font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; }
-.title-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
-.body-1 { font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
-.body-2 { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
-.body-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 400; }
-.body-5 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
-.body-6 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; }
-.button-md { font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
-.button-sm { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; }
-.caption-2 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; }
-.caption-4 { font-size: 0.75rem; line-height: 1rem; font-weight: 500; }
-.caption-5 { font-size: 0.75rem; line-height: 1rem; font-weight: 400; }
-.hero-gradient-text {
-  background: linear-gradient(to right, #000000, #666666);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body { background: var(--color-bone); color: var(--color-coal); font-family: var(--font-sans); }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+::selection { background: var(--color-signal); color: #fff; }
+[dir='rtl'] body { font-family: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif; }
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.5rem, 6vw, 5.2rem);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
 }
-.hero-gradient-text-dark {
-  background: linear-gradient(to right, #ffffff, #9b9b9b);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+[dir='rtl'] .display {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.9rem, 3.8vw, 3.1rem);
+  line-height: 1.28;
+  letter-spacing: 0;
 }
-.ease-base { transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
-.reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1); }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.tagline-word { opacity: 0.3; transition: opacity 0.5s cubic-bezier(0.22,1,0.36,1); }
-.tagline-word.on { opacity: 1; }
-@media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
-  .tagline-word { opacity: 1; transition: none; }
-  html { scroll-behavior: auto; }
+.h-section {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
 }
+[dir='rtl'] .h-section {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--color-signal);
+}
+[dir='rtl'] .eyebrow { letter-spacing: 0; font-size: 12px; }
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s cubic-bezier(.22,.7,.3,1); }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+.tabular { font-variant-numeric: tabular-nums; }
+.focus-ring:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 3px; }
+.hero-photo { filter: saturate(.85) contrast(1.05); }

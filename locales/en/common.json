@@ -1,1 +1,308 @@
-{"benefits":{"eyebrow":"Why PulseFit","items":[{"icon":"CalendarCheck","text":"Your week is planned for you, with rest days built in, so training fits around work and family.","title":"A plan that fits your week"},{"icon":"ChartLine","text":"Weight lifted, time moving and streaks are tracked automatically, so progress is never a guess.","title":"Progress you can measure"},{"icon":"Users","text":"A real coach reviews your form and answers questions, so you are never training alone.","title":"A coach in your pocket"},{"icon":"Heart","text":"Sleep, steps and water sit next to your workouts, so healthy habits grow together.","title":"Habits beyond the gym"}],"title":"Training that fits real life, not the other way round"},"demo":{"days":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"doneLabel":"Done","eyebrow":"Try the weekly planner","habits":{"items":[{"label":"Drink 8 glasses of water","xp":5},{"label":"Walk 8,000 steps","xp":5},{"label":"Sleep before midnight","xp":5},{"label":"Stretch for 10 minutes","xp":5}],"title":"Daily habits"},"plans":[{"desc":"Three short sessions a week. Learn the basic moves with guided video and plenty of rest.","duration":"30 min per session","focus":"Full body","level":"Beginner","name":"Start strong"},{"desc":"Four sessions a week with heavier lifts and short conditioning finishers.","duration":"45 min per session","focus":"Strength and conditioning","level":"Intermediate","name":"Build momentum"},{"desc":"Five sessions a week, structured lifts plus mobility work and a deload week every fourth week.","duration":"60 min per session","focus":"Strength and mobility","level":"Advanced","name":"Go further"}],"reset":"Reset week","subtitle":"Pick a plan, then tick off the days you train. Your week is saved on this device.","title":"Plan your week","workouts":["Full body A","Rest","Full body B","Rest","Full body C","Walk and stretch","Rest"]},"faq":{"eyebrow":"Questions","items":[{"a":"No. Every plan starts with bodyweight options, and dumbbells are enough for the first months.","q":"Do I need a gym membership?"},{"a":"Plans run in four week blocks. You can repeat a block or move up when the sessions feel easy.","q":"How long does a plan last?"},{"a":"Yes. Tell the app about an injury or a limitation and it swaps the move for a safe alternative.","q":"Can I train with an injury?"},{"a":"You can pause your plan anytime. Your history stays saved and you pick up where you left off.","q":"Can I pause my plan?"},{"a":"Plans include a weekly check in with a coach by message, and live sessions are available on the Coach plan.","q":"Do I get a real coach?"},{"a":"Yes. Your data stays on your account and you can export or delete it from settings.","q":"Is my data private?"},{"a":"Most people train at home with a mat and a pair of dumbbells. The app marks which moves need equipment.","q":"What equipment do I need?"},{"a":"Cancel from your account settings in a few taps. You keep access until the end of the paid period.","q":"Can I cancel anytime?"}],"title":"Frequently asked questions"},"finalCta":{"cta":"Start your first workout","text":"Your first session takes 30 minutes. Bring water, bring a mat, and start where you are.","title":"Your strongest week starts today"},"footer":{"brandText":"Workout plans, progress tracking and coaching that fit your week.","columns":[{"links":["Plans","Coaching","Pricing"],"title":"Product"},{"links":["Help centre","Contact","Community"],"title":"Support"},{"links":["Privacy policy","Terms of service"],"title":"Legal"}],"copyright":"All rights reserved.","madeWith":"Made for people who move."},"hero":{"ctaPrimary":"Start your first workout","ctaSecondary":"See the plans","eyebrow":"Fitness for busy weeks","proof":"Sample member feedback","proofText":"Members who train three times a week report feeling stronger within a month.","subtitle":"Workout plans built around your calendar, progress tracking that shows the change, and a coach who answers when you need one.","title":"Get stronger in 30 minutes a day"},"how":{"eyebrow":"How it works","steps":[{"text":"Answer five questions about your week, your space and your goal.","title":"Tell us your week"},{"text":"Get a plan with sessions, rest days and habits that fit your calendar.","title":"Get your plan"},{"text":"Tick off sessions, watch your numbers climb and check in with your coach.","title":"Train and track"}],"title":"Three steps to a plan that sticks"},"meta":{"description":"Workout plans, progress tracking and coaching built around your week.","title":"PulseFit | Workout plans and coaching that fit your week"},"nav":{"brand":"PulseFit","cta":"Start free","langLabel":"Language","links":["Plans","How it works","Pricing","FAQ"]},"pricing":{"eyebrow":"Pricing","note":"Demo pricing — prices shown are for demonstration. Cancel anytime from your account settings.","plans":[{"cta":"Start free","features":["One plan at a time","Weekly progress tracking","Habit checklist"],"name":"Starter","period":"forever","price":"Free"},{"cta":"Start 7 day free trial","features":["All plans and levels","Coach check in every week","Offline workouts","Video form guides"],"name":"Coach","period":"per month","price":"$12"},{"cta":"Talk to us","features":["Everything in Coach","Team challenges","Admin dashboard for coaches"],"name":"Teams","period":"per member, per month","price":"$8"}],"title":"Simple plans for every goal"},"tagline":"Strong is not a size. Strong is showing up three times a week.","testimonials":{"eyebrow":"Member stories","items":[{"name":"Mariam Saleh","quote":"The 30 minute sessions were the reason I stuck with it. I trained after the kids were asleep and the plan still fit.","role":"Training at home"},{"name":"Karim Adel","quote":"Seeing the weights climb week by week kept me going. The numbers made progress real, not a feeling.","role":"Intermediate plan"},{"name":"Nour El Din","quote":"My coach swapped two moves after my knee complained. I kept training instead of stopping for a month.","role":"Coach plan member"}],"note":"Sample testimonials for demonstration","title":"What members say"}}
+{
+  "meta": {
+    "title": "PulseFit — Workout plans that fit your actual week",
+    "description": "PulseFit builds a training week around the time you really have: three sessions, a coach who checks in, and progress you can see."
+  },
+  "brand": "PulseFit",
+  "nav": {
+    "skip": "Skip to content",
+    "menu": "Open menu",
+    "close": "Close",
+    "language": "Language",
+    "programs": "Programs",
+    "week": "Your week",
+    "coach": "Coaches",
+    "pricing": "Membership",
+    "faq": "Questions",
+    "cta": "Start free"
+  },
+  "hero": {
+    "eyebrow": "Strength · Conditioning · Mobility",
+    "title": "Train like your week depends on it.",
+    "sub": "PulseFit builds the training week around the hours you actually have. Three sessions, a plan that changes when your week does, and a coach who notices when you skip.",
+    "cta": "Start your first week",
+    "secondary": "See a sample week",
+    "proof": "No joining fee · Cancel any month · 1,800 members in Cairo",
+    "badge": "Sample plan inside"
+  },
+  "stats": [
+    {
+      "v": "1,800",
+      "l": "members training now"
+    },
+    {
+      "v": "3",
+      "l": "sessions a week, on average"
+    },
+    {
+      "v": "12",
+      "l": "coaches on the floor"
+    },
+    {
+      "v": "4.9",
+      "l": "average member rating"
+    }
+  ],
+  "programs": {
+    "eyebrow": "Programs",
+    "title": "Three programs, one honest week",
+    "sub": "Each program is a full week of sessions with the sets written out. Pick one and it adapts to the days you can train.",
+    "items": [
+      {
+        "n": "01",
+        "name": "Strength",
+        "level": "Beginner to advanced",
+        "meta": "3 sessions · 45 min",
+        "desc": "Squat, hinge, push, pull. Four lifts, progressive load, and a deload week every fifth week.",
+        "focus": "Barbell · Dumbbell · Machines"
+      },
+      {
+        "n": "02",
+        "name": "Conditioning",
+        "level": "All levels",
+        "meta": "3 sessions · 30 min",
+        "desc": "Intervals on the rower, bike and sled, built to leave you able to work the next morning.",
+        "focus": "Rower · Bike · Sled"
+      },
+      {
+        "n": "03",
+        "name": "Mobility",
+        "level": "All levels",
+        "meta": "2 sessions · 20 min",
+        "desc": "Hips, shoulders and ankles, for the people who sit for a living and lift after work.",
+        "focus": "Bodyweight · Bands · Mat"
+      }
+    ]
+  },
+  "week": {
+    "eyebrow": "Your week",
+    "title": "A real week, written out",
+    "sub": "Tap a day to see the session. This is the sample week a new member gets before the plan adapts to them.",
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "sessions": [
+      {
+        "day": "Mon",
+        "title": "Lower strength",
+        "time": "45 min",
+        "detail": "Back squat 4×5 · Romanian deadlift 3×8 · Split squat 3×10 · Core 3 sets"
+      },
+      {
+        "day": "Tue",
+        "title": "Rest or walk",
+        "time": "20 min",
+        "detail": "Easy walk, 6,000 steps. Optional 10 minutes of hip mobility."
+      },
+      {
+        "day": "Wed",
+        "title": "Upper strength",
+        "time": "45 min",
+        "detail": "Bench press 4×5 · Row 4×8 · Overhead press 3×8 · Pull-down 3×10"
+      },
+      {
+        "day": "Thu",
+        "title": "Conditioning",
+        "time": "30 min",
+        "detail": "Rower intervals 8×500 m, 2 min rest. Keep the last one the fastest."
+      },
+      {
+        "day": "Fri",
+        "title": "Rest",
+        "time": "—",
+        "detail": "Nothing scheduled. Sleep is part of the program."
+      },
+      {
+        "day": "Sat",
+        "title": "Full body + mobility",
+        "time": "50 min",
+        "detail": "Trap-bar deadlift 4×5 · Incline press 3×8 · Carry 3×40 m · Mobility 10 min"
+      },
+      {
+        "day": "Sun",
+        "title": "Mobility",
+        "time": "20 min",
+        "detail": "Hips, thoracic spine and ankles. Ten minutes each side, breathing slow."
+      }
+    ],
+    "coachNote": "Coach note: if Thursday is impossible, move conditioning to Saturday and drop the carry."
+  },
+  "coach": {
+    "eyebrow": "Coaches",
+    "title": "A coach who reads your log before you arrive",
+    "quote": "I do not need you to be motivated. I need to know which session you skipped and why, so next week is built for the week you actually had.",
+    "name": "Nour Selim",
+    "role": "Head coach, 11 years · CSCS certified",
+    "bio": "Nour coached national-level lifters before running the floor at PulseFit. He writes every new member's first four weeks himself.",
+    "s1v": "11 yrs",
+    "s1l": "coaching",
+    "s2v": "600+",
+    "s2l": "programs written",
+    "s3v": "48 hrs",
+    "s3l": "plan update time"
+  },
+  "features": {
+    "eyebrow": "In the app",
+    "title": "Less logging, more lifting",
+    "items": [
+      {
+        "t": "Sets that remember",
+        "d": "Last week's weight is already in the field. You change it only when the plan says to."
+      },
+      {
+        "t": "A week that moves",
+        "d": "Miss Tuesday and the rest of the week rebuilds itself around the days you still have."
+      },
+      {
+        "t": "Progress you can read",
+        "d": "One screen: load, volume and sessions done, with the trend line that matters."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Membership",
+    "title": "Join for a month, stay for the plan",
+    "sub": "One membership covers the app, the programs and the coach check-ins. The gym floor is extra if you want it.",
+    "monthly": "Monthly",
+    "yearly": "Yearly · 2 months free",
+    "note": "Prices are placeholders for this demo page. Nothing is charged here.",
+    "cta": "Start free for 14 days",
+    "tiers": [
+      {
+        "name": "App",
+        "price": "EGP 350",
+        "per": "per month",
+        "desc": "Train anywhere",
+        "badge": "",
+        "features": [
+          "All three programs",
+          "Week that adapts",
+          "Progress tracking",
+          "Monthly plan review"
+        ]
+      },
+      {
+        "name": "App + gym",
+        "price": "EGP 1,200",
+        "per": "per month",
+        "desc": "Train with a coach on the floor",
+        "badge": "Most members",
+        "features": [
+          "Everything in App",
+          "Unlimited floor access",
+          "Two coach check-ins a month",
+          "Form review on video"
+        ]
+      },
+      {
+        "name": "Coached",
+        "price": "EGP 2,400",
+        "per": "per month",
+        "desc": "One to one",
+        "badge": "",
+        "features": [
+          "Everything in App + gym",
+          "Weekly 1:1 session",
+          "Nutrition basics",
+          "Direct message to your coach"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "eyebrow": "Members",
+    "title": "People who kept showing up",
+    "items": [
+      {
+        "name": "Nada Ibrahim",
+        "role": "Member, 14 months",
+        "text": "I train three times a week between a job and two kids. The week rebuilding itself is the only reason I did not quit in month two."
+      },
+      {
+        "name": "Hassan Adel",
+        "role": "Member, 8 months",
+        "text": "I came in able to bench the bar. Eight months later it is 80 kilos, and my back stopped hurting at my desk."
+      }
+    ],
+    "note": "Sample stories written for this demo page. Photos are stock."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before your first session",
+    "sub": "The things people ask before they walk in.",
+    "items": [
+      {
+        "q": "Do I need to be fit already?",
+        "a": "No. The first two weeks are technique at a load you could do twenty times, and the plan starts where your log says you are."
+      },
+      {
+        "q": "How many days a week?",
+        "a": "Three for strength or conditioning, two for mobility. You can start with two and add a third when the week allows."
+      },
+      {
+        "q": "Can I pause the membership?",
+        "a": "Yes, once a year for up to two months, for travel or injury, with no fee."
+      },
+      {
+        "q": "Is there a joining fee?",
+        "a": "No joining fee and no contract. You cancel from the app and the membership stops at the end of the month."
+      },
+      {
+        "q": "Do you have women-only hours?",
+        "a": "Yes, every day from 2 to 4 pm, and the coaches on that shift are women."
+      },
+      {
+        "q": "What if I get injured?",
+        "a": "Tell your coach and the plan moves to what you can do. We work with a physiotherapist and refer you when it is beyond us."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start with one week",
+    "sub": "Leave your email and we send the sample week, the warm-up and the coach's notes. No card, no call.",
+    "placeholder": "you@example.com",
+    "submit": "Send my sample week",
+    "note": "One email a month at most. Leave any time.",
+    "success": "Check your inbox: the sample week is there.",
+    "errEmail": "That email address does not look right.",
+    "errRequired": "Please enter your email address."
+  },
+  "footer": {
+    "about": "PulseFit writes training weeks around the time members actually have.",
+    "product": "Programs",
+    "company": "Company",
+    "legal": "Legal",
+    "programs": "Programs",
+    "week": "Your week",
+    "coach": "Coaches",
+    "pricing": "Membership",
+    "aboutLink": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "cookies": "Cookie policy",
+    "rights": "All rights reserved.",
+    "top": "Back to top"
+  },
+  "legal": {
+    "close": "Close",
+    "privacyTitle": "Privacy policy",
+    "privacyBody": "We collect only the email you give us and use it to send the sample week you asked for. We never sell your data. This demo page stores your language choice and cookie answer in this browser only.",
+    "termsTitle": "Terms of use",
+    "termsBody": "This is a demo landing page for an invented gym. Prices, programs and members are illustrative. Nothing here is an offer, and no payment is taken.",
+    "cookiesTitle": "Cookie policy",
+    "cookiesBody": "We store your language choice and your cookie answer in your browser only. No tracking cookies are set by this demo page."
+  },
+  "cookie": {
+    "text": "We remember your language choice in this browser. Is that ok?",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}
